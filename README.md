@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**surajhatua20-pixel/surajhatua20-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Suraj Hatua 👋
 
-Here are some ideas to get you started:
+🎓 B.Tech Student in Artificial Intelligence & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a beginner developer interested in AI, Python, and workflow automation. I enjoy learning by building practical projects and improving my technical skills.
+
+## 🚀 Currently Learning
+- Python programming
+- n8n workflow automation
+- AI and business automation
+- APIs and webhooks
+
+## 🛠️ Projects
+- Simple Calculator — Python
+- Number Guessing Game — Python
+- Password Manager — Python
+- Student Manager — Python
+
+## 🎯 My Goals
+- Build practical automation projects.
+- Improve my programming skills.
+- Gain hands-on experience through an internship.
+- Learn to solve real-world business problems with technology.
+
+## 📫 Connect With Me
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/suraj-hatua-243741424/)
+- GitHub: [My GitHub](https://github.com/surajhatua20-pixel)
